@@ -3,10 +3,13 @@
 **using an Oak_Sign, you can create a quick and easy way to open the trade menu.**
 
 **Place and type:**
+
 Line_1 - [Blood]
 
 **This will change to**
+
 Line_1 - [Blood]
+
 Line_2 - Gui
 
 **Once you exit the sign editor.**
