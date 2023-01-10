@@ -1,4 +1,4 @@
-`# -------------------------- #
+# -------------------------- #
 #        PixelBlood          #
 #            By              #
 #        MythicGhoul         #
@@ -94,4 +94,4 @@ EnemyMobs:
 BossMobs:
    Wither: SOUL_SAND 
    EnderDragon: CRYING_OBSIDIAN
-   Guardian: SEA_LANTERN`
+   Guardian: SEA_LANTERN
