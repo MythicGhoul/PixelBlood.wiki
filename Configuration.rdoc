@@ -3,7 +3,7 @@
 #            By              #
 #        MythicGhoul         #
 # -------------------------- #
-#
+
 MobDamage:
    Enabled: true
    Icon: "\u2764"
