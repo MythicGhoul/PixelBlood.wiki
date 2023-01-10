@@ -1,4 +1,4 @@
-**After chaning any of these values, you'll be required to use /pb rl to see any changes to the plugin.**
+After chaning any of these values, you'll be required to use /pb rl to see any changes to the plugin.
 
 # -------------------------- #
 #        PixelBlood          #
