@@ -1,4 +1,4 @@
-**Blood rade menu sign:**
+**Blood Trade menu sign:**
 
 **using an Oak_Sign, you can create a quick and easy way to open the trade menu.**
 
