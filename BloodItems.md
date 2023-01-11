@@ -9,8 +9,10 @@
 ![life essence](https://user-images.githubusercontent.com/26663640/211685369-97f62403-aa2f-46f3-aaba-d2081530441d.png)
 
 **Soul Flask:**
-**This is aquired through random chance when defeating mobs.**
+**This is aquired through random chance when defeating mobs**
+
 **Or through the Trade Menu.**
+
 **Soul Flasks grant:**
 * DAMAGE_RESISTANCE lvl 2
 * JUMP lvl 2
