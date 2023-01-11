@@ -16,7 +16,7 @@
 
 **This can be changed to either BLOCK or PARTICLE (Case sensitive).**
 
-**This will determin if you see PARTICLE's or BLOCK particles when damaging a player.**
+**This will determine if you see PARTICLE or BLOCK particles when damaging a player.**
 
 **Example:**
 
