@@ -13,6 +13,6 @@
 * pb.admin - This will allow admins to use toggle commands and open admin panel.
 * pb.gui - This will allow players to open the trade menu.
 * pb.heal - This will allow players to use the healing aspect of Blood Items
-* pb.sign.break - This will allow the creation of the Blood Trade menu sign.
+* pb.sign.create - This will allow the creation of the Blood Trade menu sign.
 * pb.sign.break - This Will allow The Destruction of the Blood trade menu sign.
 
