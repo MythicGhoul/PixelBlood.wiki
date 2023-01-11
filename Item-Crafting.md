@@ -1,4 +1,4 @@
-**So far there is onl 1 Recipe within PixelBlood for crafting.**
+**So far there is only 1 Recipe within PixelBlood for crafting.**
 
 **Using Soul Flasks + Life Essence's will grant you 1 Soul Revival (Totem Of Undying)**
 
