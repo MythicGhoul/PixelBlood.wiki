@@ -22,11 +22,11 @@
 
 **Player:**
 
-   **Enabled: true**
+   Enabled: true
 
-   **BloodEffect: BLOCK**
+   BloodEffect: BLOCK
 
-   **BloodParticle:**
+   BloodParticle:
 
       Type: FLAME
 
@@ -34,7 +34,7 @@
 
       Amount: 100
 
-   **BloodType: REDSTONE_BLOCK**
+   BloodType: REDSTONE_BLOCK
 
 **Type can be ANY Minecraft particle.**
 
