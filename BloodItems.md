@@ -1,6 +1,6 @@
 **Life Essence:**
 
-**This is aquired through a random chance when defeating mobs.**
+**This is aquired through a random chance when defeating mobs**
 
 **Or through the Trade Menu.**
 
@@ -24,7 +24,7 @@
 
 **Soul Revival:**
 
-**Aquired through the Trade Menu.**
+**Aquired through the Trade Menu**
 
 **Or By Crafting (See Crafting Wiki)**
 
